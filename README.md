@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I help Indian software engineers with 4–10 years experience land tech lead roles or global jobs — especially in Canada/US — using positioning, communication, and personal brand strategies I learned the hard way
+
 <!--
 **poonamjagwani19/poonamjagwani19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
